@@ -1,0 +1,20 @@
+{
+  "check_id": "okta.mfa_enrollment_required",
+  "collected_at": "2026-11-27T09:57:58+00:00",
+  "collector_version": "0.1.0",
+  "controls": {
+    "ISO 27001": [
+      "A.8.5"
+    ],
+    "SOC 2": [
+      "CC6.1"
+    ]
+  },
+  "details": {},
+  "findings": [],
+  "scope": "okta:example.okta.com",
+  "source": "okta",
+  "status": "pass",
+  "summary": "1 active enrollment policy(ies) require a second factor.",
+  "title": "MFA enrollment is required"
+}

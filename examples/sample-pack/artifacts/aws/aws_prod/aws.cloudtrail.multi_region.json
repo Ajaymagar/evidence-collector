@@ -1,0 +1,20 @@
+{
+  "check_id": "aws.cloudtrail.multi_region",
+  "collected_at": "2026-11-27T09:57:58+00:00",
+  "collector_version": "0.1.0",
+  "controls": {
+    "ISO 27001": [
+      "A.8.15"
+    ],
+    "SOC 2": [
+      "CC7.2"
+    ]
+  },
+  "details": {},
+  "findings": [],
+  "scope": "aws:prod",
+  "source": "aws",
+  "status": "pass",
+  "summary": "1 multi-region trail(s) actively logging.",
+  "title": "Multi-region CloudTrail is logging"
+}

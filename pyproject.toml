@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-collector"
+version = "0.1.0"
+description = "Read-only SOC 2 / ISO 27001 evidence collection from AWS, GitHub, Okta and Drata into a hashed, auditor-friendly evidence pack."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ajay Magar" }]
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["soc2", "iso27001", "compliance", "grc", "audit", "evidence", "security"]
+
+[project.optional-dependencies]
+aws = ["boto3>=1.34"]
+
+[project.urls]
+Homepage = "https://github.com/Ajaymagar/evidence-collector"
+Blog = "https://magarajay.com/blog/"
+
+[project.scripts]
+evidence-collector = "evidence_collector.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["evidence_collector*"]

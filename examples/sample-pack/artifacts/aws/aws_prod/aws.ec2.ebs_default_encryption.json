@@ -1,0 +1,23 @@
+{
+  "check_id": "aws.ec2.ebs_default_encryption",
+  "collected_at": "2026-11-27T09:57:58+00:00",
+  "collector_version": "0.1.0",
+  "controls": {
+    "ISO 27001": [
+      "A.8.24"
+    ],
+    "SOC 2": [
+      "CC6.1"
+    ]
+  },
+  "details": {},
+  "findings": [
+    "off: ap-southeast-3",
+    "off: me-central-1"
+  ],
+  "scope": "aws:prod",
+  "source": "aws",
+  "status": "warn",
+  "summary": "EBS default encryption on in 15/17 regions.",
+  "title": "EBS encryption by default"
+}

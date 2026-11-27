@@ -1,0 +1,6 @@
+.env
+.venv/
+evidence-packs/
+__pycache__/
+*.pyc
+*.egg-info/

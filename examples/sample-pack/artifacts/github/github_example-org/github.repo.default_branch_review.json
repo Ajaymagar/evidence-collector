@@ -1,0 +1,23 @@
+{
+  "check_id": "github.repo.default_branch_review",
+  "collected_at": "2026-11-27T09:57:58+00:00",
+  "collector_version": "0.1.0",
+  "controls": {
+    "ISO 27001": [
+      "A.8.32"
+    ],
+    "SOC 2": [
+      "CC8.1"
+    ]
+  },
+  "details": {},
+  "findings": [
+    "no review rule: example-org/docs-site@main",
+    "no review rule: example-org/prototype@main"
+  ],
+  "scope": "github:example-org",
+  "source": "github",
+  "status": "warn",
+  "summary": "118/120 active repos require at least one approving review on the default branch; 2 are protected without a visible review rule; 0 are unprotected.",
+  "title": "Default branch requires an approving review"
+}

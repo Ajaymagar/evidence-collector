@@ -1,0 +1,24 @@
+{
+  "check_id": "okta.users.inactive_90d",
+  "collected_at": "2026-11-27T09:57:58+00:00",
+  "collector_version": "0.1.0",
+  "controls": {
+    "ISO 27001": [
+      "A.5.18"
+    ],
+    "SOC 2": [
+      "CC6.2",
+      "CC6.3"
+    ]
+  },
+  "details": {},
+  "findings": [
+    "contractor-a@example.com: last login 131 days ago",
+    "intern-b@example.com: never logged in"
+  ],
+  "scope": "okta:example.okta.com",
+  "source": "okta",
+  "status": "warn",
+  "summary": "2 of 180 active users haven't signed in for over 90 days (candidates for the access review).",
+  "title": "Active users inactive for over 90 days"
+}
